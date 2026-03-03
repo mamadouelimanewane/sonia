@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOOWIGS — Perruques de Luxe</title>
+  <meta name="description" content="SOOWIGS — Perruques de luxe 100% naturelles. Cheveux indiens, vietnamiens, Baleyage. Livraison mondiale.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══════════════ ANNOUNCEMENT BAR ═══════════════ -->
+<div class="ann-bar" id="ann-bar">
+  <button class="ann-x" onclick="document.getElementById('ann-bar').style.display='none'" aria-label="Fermer">&#x2715;</button>
+  <div class="ann-wrap">
+    <div class="ann-track">
+      <span>✦ Livraison mondiale disponible &mdash; Commandez maintenant</span>
+      <span>✦ Nouveauté &mdash; Découvrez notre Collection Baleyage ✨</span>
+      <span>✦ Retours gratuits sous 30 jours</span>
+      <span>✦ Paiement sécurisé &mdash; Visa · Mastercard · Mobile Money</span>
+      <span>✦ Livraison mondiale disponible &mdash; Commandez maintenant</span>
+      <span>✦ Nouveauté &mdash; Découvrez notre Collection Baleyage ✨</span>
+      <span>✦ Retours gratuits sous 30 jours</span>
+      <span>✦ Paiement sécurisé &mdash; Visa · Mastercard · Mobile Money</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header class="header" id="header">
+  <div class="hdr-wrap">
+
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="#" class="logo">SOO<em>WIGS</em></a>
+
+    <nav class="nav-desk">
+      <ul>
+        <li><a href="#" class="nl">Accueil</a></li>
+        <li><a href="#best" class="nl">Tous les Wigs</a></li>
+        <li class="has-mega">
+          <a href="#collections" class="nl arrow-link">
+            Par Collection
+            <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="megamenu">
+            <div class="mega-inner">
+              <div class="mega-list">
+                <a class="mega-item" href="#">
+                  <div class="mimg brown-girls"></div>
+                  <span>Brown Girls Collection</span>
+                </a>
+                <a class="mega-item" href="#">
+                  <div class="mimg indian"></div>
+                  <span>Indian Hair</span>
+                </a>
+                <a class="mega-item" href="#">
+                  <div class="mimg viet-raw"></div>
+                  <span>Vietnamese Raw</span>
+                </a>
+                <a class="mega-item" href="#">
+                  <div class="mimg viet-virgin"></div>
+                  <span>Vietnamese Virgin</span>
+                </a>
+                <a class="mega-item" href="#">
+                  <div class="mimg baleyage-th"></div>
+                  <span class="badge-new-sm">Nouveau</span>
+                  <span>Collection Baleyage</span>
+                </a>
+              </div>
+              <div class="mega-feat">
+                <p class="mega-label">Collection phare</p>
+                <div class="mega-feat-img baleyage-full"></div>
+                <h4>Baleyage 2025</h4>
+                <p>Reflets lumineux, texture soyeuse. Notre dernière création signature.</p>
+                <a href="#" class="btn btn-sm btn-burg">Découvrir →</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="#best" class="nl">Meilleures Ventes</a></li>
+        <li><a href="#learn" class="nl">Apprendre &amp; Grandir</a></li>
+      </ul>
+    </nav>
+
+    <div class="hdr-icons">
+      <button class="icon-btn" id="s-toggle" aria-label="Rechercher">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn" id="wish-btn" aria-label="Wishlist">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Compte">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="icon-btn cart-icon" id="cart-btn" aria-label="Panier">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge" id="cart-badge">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search bar -->
+  <div class="s-bar" id="s-bar">
+    <div class="s-inner">
+      <svg class="s-ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="s-input" placeholder="Rechercher des perruques, collections...">
+      <button id="s-close" aria-label="Fermer">&#x2715;</button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-txt">
+      <span class="pill-tag">Collection 2025</span>
+      <h1>La beauté<br><em>sans limites</em></h1>
+      <p>Perruques de luxe 100% naturelles — Cheveux indiens, vietnamiens et Baleyage. Livraison dans le monde entier.</p>
+      <div class="hero-btns">
+        <a href="#collections" class="btn btn-white">Découvrir les collections</a>
+        <a href="#best" class="btn btn-ghost">Meilleures ventes</a>
+      </div>
+      <div class="trust-row">
+        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 500+ clientes</span>
+        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 5–10 jours</span>
+        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Paiement sécurisé</span>
+      </div>
+    </div>
+
+    <div class="hero-vis">
+      <div class="hero-blob"></div>
+      <div class="hero-card hc-main">
+        <div class="hair-grad hair-baleyage"></div>
+        <div class="hc-tag">
+          <span class="hc-stars">★ 4.9</span>
+          <span>Baleyage Wig</span>
+          <b>₵ 980</b>
+        </div>
+      </div>
+      <div class="hero-card hc-sec">
+        <div class="hair-grad hair-black"></div>
+      </div>
+      <div class="hero-num hn1"><b>1 200+</b><span>Perruques<br>vendues</span></div>
+      <div class="hero-num hn2"><b>50+</b><span>Pays<br>livrés</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ COLLECTIONS ═══════════════ -->
+<section class="section" id="collections">
+  <div class="sec-head center">
+    <p class="tag">Nos collections</p>
+    <h2>Trouvez votre style parfait</h2>
+  </div>
+  <div class="grid-coll" id="coll-grid">
+    <div class="cc tall">
+      <div class="cc-img brown-girls"></div>
+      <div class="cc-ov">
+        <h3>Brown Girls<br>Collection</h3>
+        <span>32 produits</span>
+        <a href="#" class="cc-btn">Découvrir</a>
+      </div>
+    </div>
+    <div class="cc">
+      <div class="cc-img indian"></div>
+      <div class="cc-ov">
+        <h3>Indian Hair</h3>
+        <span>24 produits</span>
+        <a href="#" class="cc-btn">Découvrir</a>
+      </div>
+    </div>
+    <div class="cc">
+      <div class="cc-img viet-raw"></div>
+      <div class="cc-ov">
+        <h3>Vietnamese Raw</h3>
+        <span>18 produits</span>
+        <a href="#" class="cc-btn">Découvrir</a>
+      </div>
+    </div>
+    <div class="cc wide">
+      <div class="cc-img viet-virgin"></div>
+      <div class="cc-ov">
+        <h3>Vietnamese Virgin</h3>
+        <span>15 produits</span>
+        <a href="#" class="cc-btn">Découvrir</a>
+      </div>
+    </div>
+    <div class="cc new-coll">
+      <span class="new-pill">Nouveau ✨</span>
+      <div class="cc-img baleyage-c"></div>
+      <div class="cc-ov">
+        <h3>Collection<br>Baleyage</h3>
+        <span>12 produits</span>
+        <a href="#" class="cc-btn">Découvrir</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BEST SELLERS ═══════════════ -->
+<section class="section bg-off" id="best">
+  <div class="sec-head">
+    <div>
+      <p class="tag">Les préférées</p>
+      <h2>Meilleures Ventes</h2>
+    </div>
+    <a href="#" class="see-all">Voir tout →</a>
+  </div>
+  <div class="grid-prod" id="grid-best"></div>
+</section>
+
+<!-- ═══════════════ TICKER STRIP ═══════════════ -->
+<div class="strip">
+  <div class="strip-track">
+    <span>★ Livraison rapide</span>
+    <span>★ 100% cheveux naturels</span>
+    <span>★ Garantie 30 jours</span>
+    <span>★ Service client 7j/7</span>
+    <span>★ Livraison rapide</span>
+    <span>★ 100% cheveux naturels</span>
+    <span>★ Garantie 30 jours</span>
+    <span>★ Service client 7j/7</span>
+  </div>
+</div>
+
+<!-- ═══════════════ LEARN BANNER ═══════════════ -->
+<section class="learn-sec" id="learn">
+  <div class="learn-inner">
+    <div class="learn-txt">
+      <span class="pill-tag light">Apprendre &amp; Grandir</span>
+      <h2>Coiffez votre perruque<br><em>comme une PRO</em></h2>
+      <p>Le guide ultime pour des boucles parfaites — tutoriels vidéo, conseils d'expertes beauté et astuces de styling exclusives.</p>
+      <div class="learn-nums">
+        <div><b>12</b><span>Tutoriels vidéo</span></div>
+        <div><b>3</b><span>Guides PDF gratuits</span></div>
+        <div><b>5k+</b><span>Abonnées</span></div>
+      </div>
+      <a href="#" class="btn btn-white">Accéder aux guides gratuits</a>
+    </div>
+    <div class="learn-cards">
+      <div class="lcard lc1"><span>🎬</span><h4>Tutoriels Vidéo</h4><p>Pas à pas pour installer et coiffer votre wig</p></div>
+      <div class="lcard lc2"><span>💡</span><h4>Entretien</h4><p>Prolongez la durée de vie de vos perruques</p></div>
+      <div class="lcard lc3"><span>✂️</span><h4>Personnalisation</h4><p>Coupez et teignez votre wig à la maison</p></div>
+      <div class="lcard lc4"><span>🌟</span><h4>Tendances 2025</h4><p>Les styles qui font le buzz sur les réseaux</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ NEW ARRIVALS ═══════════════ -->
+<section class="section" id="new">
+  <div class="sec-head">
+    <div>
+      <p class="tag">Tendance</p>
+      <h2>Nouvelles Arrivées</h2>
+    </div>
+    <a href="#" class="see-all">Voir tout →</a>
+  </div>
+  <div class="grid-prod" id="grid-new"></div>
+</section>
+
+<!-- ═══════════════ REVIEWS ═══════════════ -->
+<section class="section bg-off" id="reviews">
+  <div class="sec-head center">
+    <p class="tag">Ce qu'elles disent</p>
+    <h2>Avis de nos clientes</h2>
+    <div class="rev-meta">
+      <span class="big-stars">★★★★★</span>
+      <b>4.9/5</b>
+      <span class="rev-count">— 248 avis vérifiés</span>
+    </div>
+  </div>
+  <div class="grid-rev">
+    <div class="rcard">
+      <p class="rstars">★★★★★</p>
+      <p class="rtxt">"Ma perruque est absolument magnifique&nbsp;! La qualité est incroyable, exactement comme sur les photos. Je la recommande à toutes mes amies."</p>
+      <div class="rauth">
+        <div class="ravatar" style="background:#9b3168">AM</div>
+        <div><b>Aminata M.</b><span>Dakar, Sénégal</span></div>
+      </div>
+      <span class="rprod">Lace Front Straight</span>
+    </div>
+    <div class="rcard rfeat">
+      <p class="rfeat-badge">✦ Avis vedette</p>
+      <p class="rstars">★★★★★</p>
+      <p class="rtxt">"SOOWIGS a complètement changé ma façon de voir les perruques. Qualité exceptionnelle, service client au top&nbsp;! La perruque tient toute la journée et les cheveux sont tellement doux."</p>
+      <div class="rauth">
+        <div class="ravatar" style="background:#d4950a">NY</div>
+        <div><b>Ngozi Y.</b><span>Lagos, Nigeria</span></div>
+      </div>
+      <span class="rprod">Collection Baleyage</span>
+    </div>
+    <div class="rcard">
+      <p class="rstars">★★★★★</p>
+      <p class="rtxt">"Livraison rapide et perruque de qualité premium. Deuxième commande chez SOOWIGS, toujours aussi satisfaite. Je ne change plus de boutique&nbsp;!"</p>
+      <div class="rauth">
+        <div class="ravatar" style="background:#1a6b3e">FK</div>
+        <div><b>Fatou K.</b><span>Abidjan, Côte d'Ivoire</span></div>
+      </div>
+      <span class="rprod">Indian Hair Body Wave</span>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:36px">
+    <a href="#" class="btn btn-outline-burg">Voir tous les avis (248)</a>
+  </div>
+</section>
+
+<!-- ═══════════════ NEWSLETTER ═══════════════ -->
+<section class="nl-section">
+  <div class="nl-inner">
+    <div class="nl-txt">
+      <h2>Restez dans la tendance</h2>
+      <p>Abonnez-vous et recevez <b>–10%</b> sur votre première commande + nos nouveautés en avant-première.</p>
+    </div>
+    <form class="nl-form" id="nl-form">
+      <div class="nl-row">
+        <input type="email" name="email" placeholder="Votre adresse email" required>
+        <button type="submit" class="btn btn-burg">S'abonner</button>
+      </div>
+      <p class="nl-legal">En vous abonnant vous acceptez notre politique de confidentialité.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="footer">
+  <div class="ft-top">
+    <div class="ft-brand">
+      <a href="#" class="footer-logo">SOO<em>WIGS</em></a>
+      <p>Perruques de luxe 100% naturelles pour chaque femme. Expédition mondiale depuis l'Afrique.</p>
+      <div class="ft-social">
+        <a href="#" class="soc" aria-label="Facebook">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="soc" aria-label="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" class="soc" aria-label="TikTok">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.77 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/></svg>
+        </a>
+        <a href="#" class="soc" aria-label="WhatsApp">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="ft-links">
+      <div class="ft-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#">Brown Girls Collection</a></li>
+          <li><a href="#">Indian Hair</a></li>
+          <li><a href="#">Vietnamese Raw</a></li>
+          <li><a href="#">Vietnamese Virgin</a></li>
+          <li><a href="#">Collection Baleyage</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Aide &amp; Service</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Livraison &amp; Retours</a></li>
+          <li><a href="#">Guide des tailles</a></li>
+          <li><a href="#">Comment porter une wig</a></li>
+          <li><a href="#">Nous contacter</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>À propos</h4>
+        <ul>
+          <li><a href="#">Notre histoire</a></li>
+          <li><a href="#">Nos engagements</a></li>
+          <li><a href="#">Blog beauté</a></li>
+          <li><a href="#">Affiliation</a></li>
+          <li><a href="#">Grossiste</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>&copy; 2025 SOOWIGS. Tous droits réservés.</p>
+    <div class="ft-legal">
+      <a href="#">Confidentialité</a>
+      <a href="#">CGV</a>
+      <a href="#">Mentions légales</a>
+    </div>
+    <div class="ft-pay">
+      <span>VISA</span><span>MC</span><span>PayPal</span><span>MM</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ CART DRAWER ═══════════════ -->
+<div class="ov" id="cart-ov"></div>
+<aside class="drawer cart-drawer" id="cart-drawer">
+  <div class="dr-head">
+    <h3>Mon Panier <span id="cart-n">(0)</span></h3>
+    <button class="dr-x" id="cart-x">&#x2715;</button>
+  </div>
+  <div class="dr-body" id="cart-body">
+    <div class="empty-cart">
+      <div class="empty-ico">🛍️</div>
+      <p>Votre panier est vide</p>
+      <a href="#collections" class="btn btn-burg btn-sm" onclick="closeCart()">Commencer le shopping</a>
+    </div>
+  </div>
+  <div class="dr-foot" id="cart-foot" style="display:none">
+    <div class="sub-row">
+      <span>Sous-total</span>
+      <b id="cart-tot">₵ 0</b>
+    </div>
+    <p class="sub-note">Taxes et livraison calculées à la caisse.</p>
+    <a href="#" class="btn btn-burg btn-block">Passer à la caisse →</a>
+    <button class="btn btn-outline-burg btn-block" onclick="closeCart()">Continuer mes achats</button>
+  </div>
+</aside>
+
+<!-- ═══════════════ QUICK VIEW ═══════════════ -->
+<div class="ov" id="modal-ov"></div>
+<div class="qv-modal" id="qv-modal">
+  <button class="qv-x" id="qv-x">&#x2715;</button>
+  <div class="qv-body" id="qv-body"></div>
+</div>
+
+<!-- ═══════════════ MOBILE NAV ═══════════════ -->
+<div class="ov" id="nav-ov"></div>
+<aside class="drawer mnav" id="mnav">
+  <div class="dr-head">
+    <a href="#" class="logo" style="font-size:20px">SOO<em>WIGS</em></a>
+    <button class="dr-x" id="nav-x">&#x2715;</button>
+  </div>
+  <div class="mnav-links">
+    <a href="#" class="mlink">Accueil</a>
+    <a href="#best" class="mlink" onclick="closeNav()">Tous les Wigs</a>
+    <button class="mlink mlink-exp" id="mcoll-btn">
+      Par Collection
+      <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="msub" id="mcoll-sub">
+      <a href="#" class="msub-link">Brown Girls Collection</a>
+      <a href="#" class="msub-link">Indian Hair</a>
+      <a href="#" class="msub-link">Vietnamese Raw</a>
+      <a href="#" class="msub-link">Vietnamese Virgin</a>
+      <a href="#" class="msub-link">Collection Baleyage ✨</a>
+    </div>
+    <a href="#best" class="mlink" onclick="closeNav()">Meilleures Ventes</a>
+    <a href="#learn" class="mlink" onclick="closeNav()">Apprendre &amp; Grandir</a>
+  </div>
+  <div class="mnav-foot">
+    <a href="#" class="soc">Facebook</a>
+    <a href="#" class="soc">Instagram</a>
+    <a href="#" class="soc">TikTok</a>
+  </div>
+</aside>
+
+<!-- ═══════════════ TOAST ═══════════════ -->
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
